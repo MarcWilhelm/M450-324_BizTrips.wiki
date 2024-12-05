@@ -1,84 +1,64 @@
 # Use Cases für BizTrips
 
-## Use Case 1: Trips zur Wishlist hinzufügen
-
-### Name:
-Trips zur Wishlist hinzufügen
-
-### Ziel:
+## 1. Use Case: Trips zur Wishlist hinzufügen
+### 1.1 Ziel:
 Ein Nutzer kann einen Trip seiner Wishlist hinzufügen.
 
-### Akteure:
+### 1.2 Akteure:
 - **Hauptakteur:** Nutzer  
 - **Sekundärer Akteur:** System  
 
-### Vorbedingungen:
+### 1.3 Vorbedingungen:
 - Die Applikation ist geöffnet.  
 - Der Trip ist in der Datenbank verfügbar.  
 
-### Ablauf:
+### 1.4 Ablauf:
 1. Der Nutzer öffnet die Liste der verfügbaren Trips.  
 2. Der Nutzer wählt einen Trip aus.  
 3. Der Nutzer klickt auf **„Add to Wishlist“**.  
 4. Das System speichert den Trip lokal auf dem Gerät in der Wishlist.  
 5. Das System zeigt eine Bestätigungsmeldung an (*z. B. "Trip wurde zur Wishlist hinzugefügt"*).  
 
-### Nachbedingungen:
+### 1.5 Nachbedingungen:
 - Der ausgewählte Trip ist in der lokal gespeicherten Wishlist enthalten.  
-
-### Alternative Szenarien:
-- **Trip ist bereits in der Wishlist:** Das System zeigt eine Meldung an (*z. B. "Trip ist bereits in der Wishlist gespeichert"*).  
-
 ---
 
-## Use Case 2: Trips einzeln löschen
-
-### Name:
-Einzelnen Trip aus der Wishlist löschen
-
-### Ziel:
+## 2. Use Case: Trips einzeln löschen
+### 2.1 Ziel:
 Ein Nutzer kann einen spezifischen Trip aus seiner Wishlist entfernen.
 
-### Akteure:
+### 2.2 Akteure:
 - **Hauptakteur:** Nutzer  
 - **Sekundärer Akteur:** System  
 
-### Vorbedingungen:
+### 2.3 Vorbedingungen:
 - Die Applikation ist geöffnet.  
 - Es gibt mindestens einen Trip in der Wishlist.  
 
-### Ablauf:
+### 2.4 Ablauf:
 1. Der Nutzer öffnet die Wishlist.  
 2. Der Nutzer wählt einen Trip aus, den er löschen möchte.  
 3. Der Nutzer klickt auf **„Delete Item“**.  
 4. Das System entfernt den ausgewählten Trip aus der lokal gespeicherten Wishlist.  
 5. Das System zeigt eine Bestätigungsmeldung an (*z. B. "Trip wurde entfernt"*).  
 
-### Nachbedingungen:
+### 2.5 Nachbedingungen:
 - Der ausgewählte Trip ist nicht mehr in der Wishlist enthalten.  
-
-### Alternative Szenarien:
-- **Keine Trips in der Wishlist:** Das System zeigt eine leere Liste oder meldet: *"Keine Trips in der Wishlist verfügbar."*
-
 ---
 
-## Use Case 3: Alle Trips löschen
-
-### Name:
-Alle Trips aus der Wishlist löschen  
-
-### Ziel:
+## 3. Use Case: Alle Trips löschen
+### 3.1 Ziel:
 Ein Nutzer kann alle Trips aus seiner Wishlist entfernen.  
 
-### Akteure:
+### 3.2 Akteure:
 - **Hauptakteur:** Nutzer  
 - **Sekundärer Akteur:** System  
 
-### Vorbedingungen:
+### 3.3 Vorbedingungen:
 - Die Applikation ist geöffnet.  
 - Es gibt mindestens einen Trip in der Wishlist.  
 
-### Ablauf:
+### 3.4 Ablauf:
 1. Der Nutzer öffnet die Wishlist.  
 2. Der Nutzer klickt auf **„Empty Wishlist“**.  
 3. Das System zeigt eine Bestätigungsnachricht (*z. B. "Möchten Sie wirklich alle Trips löschen?"*).  
@@ -86,39 +66,26 @@ Ein Nutzer kann alle Trips aus seiner Wishlist entfernen.
 5. Das System löscht alle Trips aus der Wishlist.  
 6. Das System zeigt eine Bestätigungsmeldung an (*z. B. "Alle Trips wurden gelöscht."*).  
 
-### Nachbedingungen:
+### 3.5 Nachbedingungen:
 - Die Wishlist ist leer.  
-
-### Alternative Szenarien:
-- **Wishlist bereits leer:** Das System zeigt eine entsprechende Meldung an (*z. B. "Es gibt keine Trips zu löschen."*).  
-
 ---
-
-## Use Case 4: Trips nach Monat filtern
-
-### Name:
-Trips nach Monat filtern  
-
-### Ziel:
+## 4. Use Case: Trips nach Monat filtern
+### 4.1 Ziel:
 Ein Nutzer kann die Trips in der Wishlist nach einem bestimmten Monat filtern.  
 
-### Akteure:
+### 4.2 Akteure:
 - **Hauptakteur:** Nutzer  
 - **Sekundärer Akteur:** System  
 
-### Vorbedingungen:
+### 4.3 Vorbedingungen:
 - Die Applikation ist geöffnet.  
 - Es gibt mindestens einen Trip in der Wishlist.  
 
-### Ablauf:
+### 4.4 Ablauf:
 1. Der Nutzer öffnet die Wishlist.  
 2. Der Nutzer wählt den Filter „Monat“ aus.  
 3. Der Nutzer gibt den gewünschten Monat ein oder wählt ihn aus einer Liste.  
 4. Das System zeigt alle Trips an, die mit dem ausgewählten Monat übereinstimmen.  
 
-### Nachbedingungen:
+### 4.5 Nachbedingungen:
 - Die gefilterte Liste wird angezeigt.  
-
-### Alternative Szenarien:
-- **Keine Trips für den ausgewählten Monat:** Das System zeigt eine Meldung an (*z. B. "Keine Trips für diesen Monat gefunden."*).  
-- **Kein Monat ausgewählt:** Das System zeigt die komplette Liste der Trips an.
