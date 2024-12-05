@@ -147,12 +147,9 @@ Dieses Testprotokoll dokumentiert die durchgeführten Tests der BizTrips-Applika
 
 | Fehler-ID | Beschreibung                                            | Schweregrad  | Status          | Lösung                                                    |
 |-----------|----------------------------------------------------------|--------------|-----------------|-----------------------------------------------------------|
-| FE-01     | Der **„Empty Wishlist“** Button war bei bestimmten Bildschirmgrößen nicht sichtbar. | Hoch         | Behoben         | Das CSS für den Button wurde angepasst, sodass er nun auch bei kleinen Bildschirmgrößen korrekt angezeigt wird. |
-| FE-02     | Beim Filtern nach Monat wurde ein Fehler im Datumsformat gefunden. | Mittel       | Behoben         | Der Fehler im Filteralgorithmus wurde korrigiert. Nun werden die Trips korrekt nach Monat gefiltert. |
+| ---   | --- | ---| ---| --- |
 
 
 ## Fazit
-Die BizTrips-Applikation hat die meisten Tests erfolgreich bestanden, was auf eine hohe Stabilität und Funktionsfähigkeit hinweist. Alle wesentlichen Funktionen wie das Hinzufügen und Löschen von Trips sowie das Filtern nach Monaten wurden korrekt umgesetzt. Einige kleinere Fehler wurden gefunden und behoben, um die Benutzererfahrung weiter zu verbessern.  
-
-Die Tests wurden mit den Tools **Jest** (für Unit-Tests) und **Cypress** (für Komponententests und End-to-End-Tests) durchgeführt. Es wird empfohlen, in zukünftigen Iterationen regelmäßig Tests zu integrieren und die Testabdeckung kontinuierlich zu erhöhen.
+---
 
