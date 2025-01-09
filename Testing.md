@@ -78,16 +78,16 @@ Dieses Testprotokoll dokumentiert die durchgeführten Tests der BizTrips-Applika
 ## 3.3 Zusammenfassung der Testfälle
 | Test-ID | Testname                       | Testart           | Ergebnis        | Anmerkungen              |
 |---------|--------------------------------|-------------------|-----------------|--------------------------|
-| UT-01   | `addToWishlist` Funktion       | Unit-Test         | ---| --- |
-| UT-02   | `deleteItem` Funktion          | Unit-Test         | ---| --- |
-| UT-03   | `filterByMonth` Funktion       | Unit-Test         | ---| --- |
-| CT-01   | **Add to Wishlist Button**     | Komponententest   | ---| --- |
-| CT-02   | **Delete Item Button**         | Komponententest   | ---| --- |
-| CT-03   | **Filter Dropdown**            | Komponententest   | ---| --- |
-| E2E-01  | Trip hinzufügen                | End-to-End-Test   | ---| --- |
-| E2E-02  | Trip löschen                   | End-to-End-Test   | ---| --- |
-| E2E-03  | Alle Trips löschen             | End-to-End-Test   | ---| --- |
-| E2E-04  | Trips nach Monat filtern       | End-to-End-Test   | ---| --- |
+| UT-01   | `addToWishlist` Funktion       | Unit-Test         | GOOD| --- |
+| UT-02   | `deleteItem` Funktion          | Unit-Test         | GOOD| --- |
+| UT-03   | `filterByMonth` Funktion       | Unit-Test         | GOOD| --- |
+| CT-01   | **Add to Wishlist Button**     | Komponententest   | GOOD| --- |
+| CT-02   | **Delete Item Button**         | Komponententest   | GOOD| --- |
+| CT-03   | **Filter Dropdown**            | Komponententest   | GOOD| --- |
+| E2E-01  | Trip hinzufügen                | End-to-End-Test   | GOOD| --- |
+| E2E-02  | Trip löschen                   | End-to-End-Test   | GOOD| --- |
+| E2E-03  | Alle Trips löschen             | End-to-End-Test   | GOOD| --- |
+| E2E-04  | Trips nach Monat filtern       | End-to-End-Test   | GOOD| --- |
 
 ## 3.4 Detaillierte Testergebnisse
 
