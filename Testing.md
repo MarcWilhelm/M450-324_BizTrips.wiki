@@ -55,9 +55,9 @@ Das Testkonzept für die BizTrips-Applikation basiert auf der **Testpyramide**, 
 - **End-to-End-Tests**: Cypress führt automatisierte Tests in einer realitätsnahen Umgebung durch (Staging- oder Produktionsumgebung).
 
 ## 2.5 Teststrategie
-- **Automatisierung**: Unit- und Komponententests sind vollständig automatisiert. E2E-Tests werden regelmäßig in CI/CD-Pipelines ausgeführt.  
+- **Automatisierung**: Unit- und Komponententests sind vollständig automatisiert. E2E-Tests werden regelmässig in CI/CD-Pipelines ausgeführt.  
 - **Abdeckung**: Ziel ist eine Testabdeckung von 80% für Unit- und Komponententests und vollständige Abdeckung der wichtigsten Benutzerflüsse in E2E-Tests.  
-- **Wartung**: Testfälle werden regelmäßig überprüft und bei Änderungen an der Applikation aktualisiert.
+- **Wartung**: Testfälle werden regelmässig überprüft und bei Änderungen an der Applikation aktualisiert.
 
 ## 2.6 Abschluss
 Das Testkonzept stellt sicher, dass die BizTrips-Applikation robust, fehlerfrei und nutzerfreundlich ist. Die Kombination aus Unit-, Komponententests und End-to-End-Tests bietet eine umfassende Qualitätssicherung.
