@@ -93,34 +93,34 @@ Dieses Testprotokoll dokumentiert die durchgeführten Tests der BizTrips-Applika
 
 ### 3.4.1 **Unit-Test: `addToWishlist` Funktion**
 - **Test-ID**: UT-01  
-- **Durchgeführt von**: Max Mustermann  
-- **Datum**: 05.12.2024  
+- **Durchgeführt von**: Marc Wilhelm  
+- **Datum**: 16.01.2025  
 - **Beschreibung**: Überprüft, ob ein Trip korrekt zur Wishlist hinzugefügt wird.  
-- **Ergebnis**: **---**  
+- **Ergebnis**: Erfolgreich 
 - **Details**: Der Test hat gezeigt, dass der Trip korrekt zur Wishlist hinzugefügt wird, wenn der Button **„Add to Wishlist“** geklickt wird.
 
 ### 3.4.2 **Unit-Test: `deleteItem` Funktion**
 - **Test-ID**: UT-02  
-- **Durchgeführt von**: Anna Schmidt  
-- **Datum**: 05.12.2024  
+- **Durchgeführt von**: Noah Lauper  
+- **Datum**: 16.01.2025  
 - **Beschreibung**: Überprüft, ob ein Trip korrekt aus der Wishlist entfernt wird.  
-- **Ergebnis**: **---**  
+- **Ergebnis**: Erfolgreich  
 - **Details**: Der Test hat gezeigt, dass der **„Delete Item“** Button den Trip aus der Wishlist entfernt.
 
 ### 3.4.3 **Komponententest: `Add to Wishlist Button`**
 - **Test-ID**: CT-01  
-- **Durchgeführt von**: Max Mustermann  
-- **Datum**: 06.12.2024  
+- **Durchgeführt von**: Marc Wilhelm  
+- **Datum**: 16.01.2025  
 - **Beschreibung**: Überprüft, ob der **„Add to Wishlist“** Button korrekt gerendert und klickbar ist.  
-- **Ergebnis**: **---**  
+- **Ergebnis**: Erfolgreich  
 - **Details**: Der Button wird korrekt angezeigt und funktioniert wie erwartet.
 
 ### 3.4.4 **End-to-End-Test: Trip hinzufügen**
 - **Test-ID**: E2E-01  
-- **Durchgeführt von**: Anna Schmidt  
-- **Datum**: 06.12.2024  
+- **Durchgeführt von**: Kai Wenninger  
+- **Datum**: 16.01.2025  
 - **Beschreibung**: Testet den Workflow: Trip zur Wishlist hinzufügen.  
-- **Ergebnis**: **---**  
+- **Ergebnis**: Erfolgreich  
 - **Details**: Der Trip wird erfolgreich zur Wishlist hinzugefügt, und die Bestätigungsmeldung wird korrekt angezeigt.
 
 ## 3.5 Gefundene Fehler
